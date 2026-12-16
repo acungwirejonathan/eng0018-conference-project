@@ -1,16 +1,302 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My ENG0018 Conference Project</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Benefits and Risks of Using AI Coding Assistants</title>
+
+<style>
+* { box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #263445;
+  background: #f2f5f9;
+}
+
+header {
+  background: #12345a;
+  color: white;
+  padding: 42px 20px;
+  text-align: center;
+  border-bottom: 6px solid #e6b84b;
+}
+
+header .university {
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+header h1 { max-width: 850px; margin: 18px auto; }
+
+nav {
+  background: #1d426b;
+  padding: 14px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px 10px;
+  font-size: 14px;
+}
+
+nav a:hover { text-decoration: underline; }
+
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 35px;
+  background: white;
+  box-shadow: 0 3px 15px #00000010;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #174b7a;
+  border-bottom: 2px solid #dce6f1;
+  padding-bottom: 8px;
+  margin-top: 35px;
+}
+
+p { margin-bottom: 18px; }
+
+.toc, .presentation {
+  background: #edf3f9;
+  padding: 20px 25px;
+  border-radius: 8px;
+}
+
+.toc a { color: #174b7a; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #ccd6e1;
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th { background: #e9f0f7; color: #173c61; }
+
+.references li {
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
+
+a { color: #1767a5; }
+
+.word-count {
+  background: #edf3f9;
+  border-left: 5px solid #174b7a;
+  padding: 15px 20px;
+  margin-top: 25px;
+  border-radius: 5px;
+}
+
+footer {
+  background: #12345a;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 14px;
+}
+
+@media(max-width:650px) {
+  main { margin: 12px; padding: 20px; }
+  nav { position: static; }
+  nav a { margin: 5px; }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Use of Generative AI in Coding</h1>
+<header>
+  <div class="university">University of Surrey | FEPS Foundation Year</div>
+  <h1>The Benefits and Risks of Using AI Coding Assistants</h1>
+  <p>ENG0018 Scientific Conference Project</p>
+</header>
 
-    <h2>
-        This webpage is for my ENG0018 conference project.
-        My research will show how generative AI is used in coding.
-    </h2>
+<nav>
+  <a href="#abstract">Abstract</a>
+  <a href="#introduction">Introduction</a>
+  <a href="#benefits">Benefits</a>
+  <a href="#risks">Risks</a>
+  <a href="#discussion">Discussion</a>
+  <a href="#conclusion">Conclusion</a>
+  <a href="#references">References</a>
+  <a href="#presentation">Presentation</a>
+</nav>
+
+<main>
+
+<div class="toc">
+<h2 style="margin-top:0">Table of Contents</h2>
+<ul>
+<li><a href="#abstract">Abstract</a></li>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#benefits">Benefits of AI Coding Assistants</a></li>
+<li><a href="#risks">Risks of AI Coding Assistants</a></li>
+<li><a href="#discussion">Discussion</a></li>
+<li><a href="#conclusion">Conclusion</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#presentation">Digital Presentation</a></li>
+</ul>
+</div>
+
+<section id="abstract">
+<h2>Abstract</h2>
+<p>AI coding assistants have become more valuable in the modern day to help programmers write, review and improve the code more efficiently. These systems use machine learning patterns, algorithms to process the developer’s request and help them with suitable suggestions and finally also training data which contains programming documentation explaining how different programming languages work. As a result developers can get more work done and focus more on dealing with more complex problems. Seeing these advantages, excessive dependence on these tools can weaken the skills of the developer on programming as it neglects the duty of actively debugging and solving common issues which may hinder their knowledge in programming long term. Furthermore these tools may also contain errors and vulnerabilities and may end up providing wrong information. Understanding these benefits and drawbacks will help developers improve their understanding of coding.</p>
+</section>
+
+<section id="introduction" class="article-section">
+<h2>Introduction</h2>
+<p>AI coding assistants are becoming widely used by a lot of developers today by helping these new developers produce work a lot faster and more efficiently. However if relied on massively it may cause them to become less skilled at debugging and lose understanding on how to fix their own code.</p>
+</section>
+
+<section id="benefits" class="article-section">
+<h2>Benefits of AI Coding Assistants</h2>
+
+<p>There are so many benefits that come when AI is used to code projects. For example it provides hints and suggestions to developers which enable them to improve their code and speed up development time.</p>
+
+<p>One of the huge benefits is that they help to support learning. Beginner developers can ask questions about the specific parts of code or new languages they have never used and then either get explanations or examples showing how a particular line of code or how a feature works <a href="#ref-groothuijsen">(Groothuijsen et al., 2024)</a>. For example a student learning python may ask an AI assistant to explain loops and functions and receive examples and explanations immediately. This allows the beginners to understand unfamiliar concepts without spending too much time searching through the documentation and using random tutorials. These tools can also provide alternative suggestions to the same or different problems within the code to allow learners to have a comparison between different concepts. This helps developers gain a broad knowledge of techniques and helps to improve their ability to solve problems independently.</p>
+
+<p>Another benefit of AI coding assistants is they improve productivity and efficiency. These tools produce solutions and hints to help developers reduce the time spent on common tasks. For example a developer creating a login system may receive suggestions that can be added to the project to improve it. Research by <a href="#ref-sergeyuk">Sergeyuk et al. (2025)</a> found that AI coding assistants are widely being used in software development and are valued for supporting programmers in development so they can spend more time on other parts of the project such as software design and testing and fixing the software.</p>
+</section>
+
+<section id="risks" class="article-section">
+<h2>Risks of AI Coding Assistants</h2>
+
+<p>While AI coding assistants offer several benefits they also contain risks that need to be taken into consideration. Despite being able to generate code and provide immediate support, they won’t always be accurate or reliable. So developers have to use them carefully and review any work produced by these tools before implementing it.</p>
+
+<p>One huge risk is excessive reliance on AI tools will force developers to neglect the learning aspect and may affect their experience as later down the line they won't be able to deal with more complex problems in the future which becomes concerning. Research by <a href="#ref-akcapinar">(Akçapınar and Sidan, 2024)</a> found that students often trusted AI tools despite the generated data being inaccurate. In their study, 33 out of 36 students who received the incorrect response ended up answering the question incorrectly showing the risks of excessively relying on these tools.</p>
+
+<p>Another huge risk is that using these tools may reduce the amount of code to be reviewed and reduce accountability for the decisions during programming. Because AI generated code always looks professional and finished, programmers may trust the output without checking it for any errors. Research by <a href="#ref-perry">(Perry et al., 2023)</a> found that the participants using AI tools produce less secure code while showing confidence in the code security. This may cause hidden vulnerabilities to infiltrate the system and cause harm to it.</p>
+</section>
+
+<section id="discussion" class="article-section">
+<h2>Discussion</h2>
+
+<p>The findings discussed in the article show that AI coding assistants offer both significant advantages and risks for developers. On one hand these tools can improve productivity and support learning by providing immediate explanations and solutions. Studies have shown that programmers and students use AI assistants to help complete coding tasks more efficiently and gain a better understanding of programming concepts (<a href="#ref-groothuijsen">Groothuijsen et al., 2024</a>; <a href="#ref-sergeyuk">Sergeyuk et al., 2025</a>).</p>
+
+<p>However the research also shows concerns such as excessive reliance on these tools may not improve understanding and inaccurate responses can negatively affect the users learning experience (<a href="#ref-akcapinar">Akçapınar and Sidan, 2024</a>). Security related issues found that developers using these tools can make their code less secure and have hidden vulnerabilities despite having confidence in having their work finished (<a href="#ref-perry">Perry et al., 2023</a>). These findings suggest AI generated code should be placed under review before implementing it.</p>
+</section>
+
+<section id="conclusion" class="article-section">
+<h2>Conclusion</h2>
+
+<p>AI coding assistants have become valuable tools for software development today by helping developers improve productivity, learn new languages and understand code better and also solve problems quicker. However there risks that include excessive reliance on these tools can cause reduced code review and long term weaken the knowledge for developers. Furthermore AI generated code may contain errors or security vulnerabilities that may go unseen. Therefore, AI coding assistance with careful usage as support tools should be applied rather than as replacements for human knowledge and judgement. Overall the benefits outweigh the risk when the tools are used responsibly and alongside knowledgeable developers.</p>
+</section>
+
+<section>
+<h2>Comparison of Benefits and Risks</h2>
+<p>Table 1 summarises the main benefits and risks discussed in this article.</p>
+
+<table>
+<thead>
+<tr><th>Benefits</th><th>Risks</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Supports learning through explanations and examples.</td>
+<td>Over-reliance may weaken independent problem-solving.</td>
+</tr>
+<tr>
+<td>Can improve productivity and reduce time spent on common tasks.</td>
+<td>Generated code may contain errors or security vulnerabilities.</td>
+</tr>
+<tr>
+<td>Provides suggestions and alternative approaches.</td>
+<td>Developers may accept suggestions without reviewing them.</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Table 1:</strong> Summary of the benefits and risks of AI coding assistants.</p>
+</section>
+
+<div class="word-count">
+<strong>Article word count:</strong>
+<span id="wordCount">Calculating...</span>
+<p style="font-size:13px;margin-bottom:0">Counts the main article sections, excluding the abstract and reference list. Verify the official count in your word processor.</p>
+</div>
+
+<section id="references">
+<h2>References</h2>
+<ol class="references">
+
+<li id="ref-sergeyuk">
+Sergeyuk, O., et al. (2025). <em>Using AI-based coding assistants in practice: State of affairs, perceptions, and ways forward.</em> Information and Software Technology, 178, 107610.
+<a href="https://www.sciencedirect.com/science/article/abs/pii/S0950584924002155" target="_blank">View source</a>.
+</li>
+
+<li id="ref-groothuijsen">
+Groothuijsen, B., et al. (2024). <em>AI chatbots in programming education: Students' use in a scientific computing course and consequences for learning.</em> Computers and Education: Artificial Intelligence.
+<a href="https://www.sciencedirect.com/science/article/pii/S2666920X24000936" target="_blank">View source</a>.
+</li>
+
+<li id="ref-perry">
+Perry, N., Srivastava, M., Kumar, D. and Boneh, D. (2023). ‘Do users write more insecure code with AI assistants?’, <em>Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security</em>, pp. 2785–2799.
+<a href="https://doi.org/10.1145/3576915.3623157" target="_blank">View source</a>.
+</li>
+
+<li id="ref-akcapinar">
+Akçapınar, G. and Sidan, E. (2024). ‘AI chatbots in programming education: guiding success or encouraging plagiarism’, <em>Discover Artificial Intelligence</em>, 4, Article 87.
+<a href="https://doi.org/10.1007/s44163-024-00203-7" target="_blank">View source</a>.
+</li>
+
+</ol>
+</section>
+
+<section id="presentation">
+<h2>Digital Presentation</h2>
+<div class="presentation">
+<p>The digital presentation accompanying this research article will be provided here.</p>
+<p><strong>Presentation slides:</strong> Upload your presentation file to this GitHub repository and add its link here.</p>
+<p><strong>Audio recording:</strong> Upload your recorded presentation and add its link here.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>ENG0018 | University of Surrey Foundation Year Conference Project</p>
+<p>Last Modified: <span id="lastModified">Loading...</span></p>
+</footer>
+
+<script>
+
+const articleSections = document.querySelectorAll(".article-section");
+let totalWords = 0;
+
+articleSections.forEach(section => {
+  const text = section.innerText || section.textContent;
+  const words = text.trim().match(/\b[\w’'-]+\b/g);
+  if (words) totalWords += words.length;
+});
+
+document.getElementById("wordCount").textContent =
+  totalWords + " words";
+
+
+document.getElementById("lastModified").textContent =
+  new Date(document.lastModified).toLocaleString("en-GB");
+</script>
 
 </body>
 </html>
